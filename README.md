@@ -26,10 +26,7 @@ Sistema de gerenciamento de eventos que reúne uma aplicação Django, um banco 
 
 ## Tecnologias que utilizo
 
-<p>
-  <img src="assets/competencias/apis.png" width="335" alt="Aplicações e APIs: C#, .NET, ASP.NET, Entity Framework Core, Swagger">
-  <img src="assets/competencias/bancos.png" width="335" alt="Bancos de dados: SQL Server, SSMS, Code First, Migrations">
-  <img src="assets/competencias/interfaces.png" width="335" alt="Interfaces web: JavaScript, HTML, CSS">
-  <img src="assets/competencias/ferramentas.png" width="335" alt="Ferramentas: Visual Studio, Git, GitHub, SQL Server Management Studio">
-  <img src="assets/competencias/bi.png" width="335" alt="Análise de dados: Power BI, Visualização de dados">
-</p>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/competencias/painel-compacto.png">
+  <img src="assets/competencias/painel.png" width="100%" alt="Aplicações e APIs: C#, .NET, ASP.NET, Entity Framework Core e Swagger. Banco de dados: SQL Server, SSMS, Code First e migrations. Interfaces: JavaScript, HTML e CSS. Análise de dados: Power BI. Ferramentas: Visual Studio, Git, GitHub e SSMS.">
+</picture>
