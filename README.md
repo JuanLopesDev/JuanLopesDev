@@ -20,11 +20,16 @@ Sistema de gerenciamento de eventos que reúne uma aplicação Django, um banco 
 
 ## Meu trabalho na UGB-FERP
 
-Desenvolvo funcionalidades para sistemas institucionais, integro aplicações por APIs e cuido da manutenção e do desempenho dos bancos SQL Server. Também acompanho as aplicações em uso, investigo falhas e implemento correções.
+- **Desenvolvimento e integração** · Crio funcionalidades para os sistemas institucionais e conecto aplicações por APIs.
+- **Dados e desempenho** · Cuido da manutenção e do desempenho dos bancos SQL Server.
+- **Sustentação** · Acompanho os sistemas em uso, investigo falhas e implemento correções.
 
-| Área | Tecnologias que utilizo |
-| --- | --- |
-| Aplicações e APIs | C#, ASP.NET, .NET, Entity Framework Core e Swagger |
-| Banco de dados | SQL Server, SSMS, Code First e migrations |
-| Interfaces | JavaScript, HTML e CSS |
-| Ferramentas | Visual Studio, Git e GitHub |
+## Tecnologias que utilizo
+
+<p>
+  <img src="assets/competencias/apis.png" width="335" alt="Aplicações e APIs: C#, .NET, ASP.NET, Entity Framework Core, Swagger">
+  <img src="assets/competencias/bancos.png" width="335" alt="Bancos de dados: SQL Server, SSMS, Code First, Migrations">
+  <img src="assets/competencias/interfaces.png" width="335" alt="Interfaces web: JavaScript, HTML, CSS">
+  <img src="assets/competencias/ferramentas.png" width="335" alt="Ferramentas: Visual Studio, Git, GitHub, SQL Server Management Studio">
+  <img src="assets/competencias/bi.png" width="335" alt="Análise de dados: Power BI, Visualização de dados">
+</p>
