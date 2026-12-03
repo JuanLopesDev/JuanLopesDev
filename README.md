@@ -1,34 +1,22 @@
-![Juan Lopes Silvério — Desenvolvedor full stack com C#, .NET e SQL Server](assets/capa-juan.png)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/capa-juan.png">
+  <img src="assets/capa-juan.gif" width="100%" alt="Juan Lopes Silvério · Desenvolvedor full stack">
+</picture>
 
 Sou graduando em **Engenharia de Software** e desenvolvo sistemas web na **UGB-FERP**. Trabalho com C# e SQL Server, da modelagem do banco às telas que as pessoas usam no dia a dia.
 
-[LinkedIn](https://www.linkedin.com/in/juan-lopes-silv%C3%A9rio) · [E-mail](mailto:juan.lopes.silverio@gmail.com)
+<a href="https://www.linkedin.com/in/juan-lopes-silv%C3%A9rio"><img src="assets/linkedin.png" width="120" alt="Visitar meu LinkedIn"></a>
+<a href="mailto:juan.lopes.silverio@gmail.com"><img src="assets/email.png" width="120" alt="Enviar e-mail para Juan Lopes Silvério"></a>
 
 ## Projetos selecionados
 
-### Adapta · Tecnologia assistiva na educação
+<a href="https://github.com/JuanLopesDev/Adapta-ia"><img src="assets/adapta.png" width="100%" alt="Abrir projeto Adapta · Tecnologia assistiva na educação"></a>
 
 Meu TCC nasceu de uma pergunta: como mudar a apresentação de uma prova e preservar a habilidade que o professor quer avaliar? No Adapta, o docente envia uma avaliação em PDF ou Word, revisa as questões extraídas e compara o original com a versão adaptada antes de aprová-la.
 
-**C# · ASP.NET Core MVC · Entity Framework Core · SQL Server**
-
-[Conheça o Adapta](https://github.com/JuanLopesDev/Adapta-ia)
-
-### EventHub · Eventos acadêmicos
+<a href="https://github.com/JuanLopesDev/eventhub-k3s-django"><img src="assets/eventhub.png" width="100%" alt="Abrir projeto EventHub · Eventos acadêmicos"></a>
 
 Sistema de gerenciamento de eventos que reúne uma aplicação Django, um banco MySQL e a implantação em um cluster Kubernetes com K3s. O repositório mostra como essas peças se conectam.
-
-**Python · Django · MySQL · Docker · Kubernetes**
-
-[Explore o EventHub](https://github.com/JuanLopesDev/eventhub-k3s-django)
-
-### TccApi · Cadastro de trabalhos de conclusão
-
-API REST para cadastrar trabalhos de conclusão de curso. O modelo em C# orienta a criação do banco com migrations do Entity Framework Core, e o Swagger documenta os endpoints.
-
-**ASP.NET Core · Entity Framework Core · SQL Server · Swagger**
-
-[Veja a TccApi](https://github.com/JuanLopesDev/TccApi)
 
 ## Meu trabalho na UGB-FERP
 
