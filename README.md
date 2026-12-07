@@ -3,10 +3,11 @@
   <img src="assets/capa-juan.gif" width="100%" alt="Juan Lopes Silvério · Desenvolvedor full stack">
 </picture>
 
-Sou graduando em **Engenharia de Software** e desenvolvo sistemas web na **UGB-FERP**. Trabalho com C# e SQL Server, da modelagem do banco às telas que as pessoas usam no dia a dia.
+Sou desenvolvedor na **UGB-FERP** e graduando em **Engenharia de Software**. Trabalho principalmente com **C#, .NET e SQL Server**, conectando APIs, dados e interfaces para criar sistemas úteis e fáceis de manter.
 
 <a href="https://www.linkedin.com/in/juan-lopes-silv%C3%A9rio"><img src="assets/linkedin.png" width="120" alt="Visitar meu LinkedIn"></a>
 <a href="mailto:juan.lopes.silverio@gmail.com"><img src="assets/email.png" width="120" alt="Enviar e-mail para Juan Lopes Silvério"></a>
+<a href="https://juanlopesdev.github.io/juan-lopes-portfolio/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-Ver%20site-7662e8?style=for-the-badge" alt="Visitar meu portfólio"></a>
 
 ## Projetos selecionados
 
