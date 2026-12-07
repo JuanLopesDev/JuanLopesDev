@@ -22,23 +22,34 @@ Construo sistemas web com **C#, .NET e SQL Server**, conectando APIs, dados e in
 
 ## 🚀 Projetos em destaque
 
-<a href="https://github.com/JuanLopesDev/Adapta-ia"><img src="assets/adapta.png" width="100%" alt="Abrir projeto Adapta · Tecnologia assistiva na educação"></a>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/JuanLopesDev/Adapta-ia"><img src="assets/adapta.png" width="100%" alt="Adapta · Avaliações escolares acessíveis"></a>
+      <p><strong>Adapta</strong><br>Meu TCC explora como adaptar a apresentação de avaliações sem mudar a habilidade avaliada. O professor envia PDF ou Word, revisa as questões e compara as versões antes de aprovar.</p>
+      <sub>C# · ASP.NET Core · SQL Server</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/JuanLopesDev/eventhub-k3s-django"><img src="assets/eventhub.png" width="100%" alt="EventHub · Eventos acadêmicos em Kubernetes"></a>
+      <p><strong>EventHub</strong><br>Sistema de gerenciamento de eventos acadêmicos com aplicação Django, banco MySQL e implantação em cluster Kubernetes com K3s.</p>
+      <sub>Django · MySQL · Kubernetes · K3s</sub>
+    </td>
+  </tr>
+</table>
 
-Meu TCC nasceu de uma pergunta: como mudar a apresentação de uma prova e preservar a habilidade que o professor quer avaliar? No Adapta, o docente envia uma avaliação em PDF ou Word, revisa as questões extraídas e compara o original com a versão adaptada antes de aprová-la.
+## 💼 Atuação profissional
 
-<a href="https://github.com/JuanLopesDev/eventhub-k3s-django"><img src="assets/eventhub.png" width="100%" alt="Abrir projeto EventHub · Eventos acadêmicos"></a>
+<table>
+  <tr>
+    <td width="33%" valign="top"><strong>Desenvolvimento</strong><br>Criação de funcionalidades para sistemas institucionais e integração entre aplicações por APIs.</td>
+    <td width="33%" valign="top"><strong>Dados</strong><br>Manutenção e desempenho de bancos de dados SQL Server.</td>
+    <td width="33%" valign="top"><strong>Sustentação</strong><br>Acompanhamento de sistemas, investigação de falhas e implementação de correções.</td>
+  </tr>
+</table>
 
-Sistema de gerenciamento de eventos que reúne uma aplicação Django, um banco MySQL e a implantação em um cluster Kubernetes com K3s. O repositório mostra como essas peças se conectam.
+## 🧰 Stack e ferramentas
 
-## 💼 Experiência na UGB-FERP
-
-- **Desenvolvimento e integração** · Crio funcionalidades para os sistemas institucionais e conecto aplicações por APIs.
-- **Dados e desempenho** · Cuido da manutenção e do desempenho dos bancos SQL Server.
-- **Sustentação** · Acompanho os sistemas em uso, investigo falhas e implemento correções.
-
-## 🧰 Tecnologias e ferramentas
-
-<p>
+<p align="center">
   <img src="assets/competencias/apis.png" width="335" alt="Aplicações e APIs: C#, .NET, ASP.NET, Entity Framework Core, Swagger">
   <img src="assets/competencias/bancos.png" width="335" alt="Bancos de dados: SQL Server, SSMS, Code First, Migrations">
   <img src="assets/competencias/interfaces.png" width="335" alt="Interfaces web: JavaScript, HTML, CSS">
