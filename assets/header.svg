@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="350" viewBox="0 0 1200 350" role="img" aria-label="Juan Lopes Silvério — Desenvolvedor Full Stack">
+<title>Juan Lopes Silvério — Desenvolvedor Full Stack</title><desc>Banner animado com terminal, nome e órbitas de tecnologias: C#, .NET, SQL, JavaScript e Git.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1022"/><stop offset=".6" stop-color="#0c1230"/><stop offset="1" stop-color="#140e33"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#7758E8" stroke-opacity=".11"/></pattern>
+<radialGradient id="glow"><stop offset="0" stop-color="#7758E8" stop-opacity=".42"/><stop offset="1" stop-color="#7758E8" stop-opacity="0"/></radialGradient>
+<radialGradient id="glow2"><stop offset="0" stop-color="#22d3ee" stop-opacity=".16"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+<linearGradient id="gname" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset=".55" stop-color="#c4b5fd"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+<linearGradient id="og" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+<filter id="blur" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="14"/></filter><style>
+  text{font-family:'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif}
+  .m{font-family:'JetBrains Mono','Fira Code','SF Mono',Consolas,'DejaVu Sans Mono',monospace}
+  @keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+  @keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
+  @keyframes fi{from{opacity:0}}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  @keyframes float{from{transform:translateY(0)}to{transform:translateY(-14px)}}
+  .cur{animation:blink 1s steps(1) infinite}
+  .pls{animation:pulse 2.4s ease-in-out infinite}
+  @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style></defs>
+
+<rect width="1200" height="350" rx="18" fill="url(#bg)"/>
+<rect width="1200" height="350" rx="18" fill="url(#grid)"/>
+<circle cx="915" cy="170" r="260" fill="url(#glow)"/>
+<circle cx="180" cy="330" r="220" fill="url(#glow2)"/>
+<text class="m fl" x="520" y="110" font-size="15" fill="#a78bfa" opacity=".28" style="animation:float 5s ease-in-out 0s infinite alternate">{ }</text><text class="m fl" x="560" y="300" font-size="15" fill="#a78bfa" opacity=".28" style="animation:float 5s ease-in-out 1.2s infinite alternate">&lt;/&gt;</text><text class="m fl" x="640" y="120" font-size="15" fill="#a78bfa" opacity=".28" style="animation:float 5s ease-in-out 2.4s infinite alternate">=&gt;</text><text class="m fl" x="700" y="270" font-size="15" fill="#a78bfa" opacity=".28" style="animation:float 5s ease-in-out 0.6s infinite alternate">01</text><text class="m fl" x="1080" y="50" font-size="15" fill="#a78bfa" opacity=".28" style="animation:float 5s ease-in-out 1.8s infinite alternate">SELECT</text><text class="m fl" x="1140" y="300" font-size="15" fill="#a78bfa" opacity=".28" style="animation:float 5s ease-in-out 3s infinite alternate">#</text><text class="m fl" x="700" y="36" font-size="15" fill="#a78bfa" opacity=".28" style="animation:float 5s ease-in-out 2.1s infinite alternate">async</text><text class="m fl" x="1130" y="180" font-size="15" fill="#a78bfa" opacity=".28" style="animation:float 5s ease-in-out 0.3s infinite alternate">();</text>
+<rect width="1200" height="2" fill="#22d3ee" opacity=".18"><animate attributeName="y" dur="6s" repeatCount="indefinite" values="0;350"/></rect>
+
+<!-- órbitas -->
+<circle cx="915" cy="170" r="132" fill="none" stroke="#7758E8" stroke-opacity=".35" stroke-dasharray="3 9" style="transform-box:fill-box;transform-origin:center;animation:spin 40s linear infinite"/>
+<circle cx="915" cy="170" r="96" fill="none" stroke="#22d3ee" stroke-opacity=".25"/>
+<g transform="rotate(-22 915 170)"><ellipse cx="915" cy="170" rx="205" ry="64" fill="none" stroke="url(#og)" stroke-width="1.4" stroke-opacity=".9"/>
+<g><animateMotion dur="15s" repeatCount="indefinite" begin="0s" path="M1120 170 A205 64 0 1 1 710 170 A205 64 0 1 1 1120 170"/><g transform="rotate(22)"><g><rect x="-31.6" y="-15" width="63.2" height="30" rx="15" fill="#0f1629" stroke="#a78bfa" stroke-opacity=".9"/>
+<circle cx="-16.6" cy="0" r="4" fill="#a78bfa"/>
+<text class="m" x="-5.600000000000001" y="5" font-size="14" font-weight="700" fill="#e6edf3">C#</text></g></g></g><g><animateMotion dur="15s" repeatCount="indefinite" begin="-7.5s" path="M1120 170 A205 64 0 1 1 710 170 A205 64 0 1 1 1120 170"/><g transform="rotate(22)"><g><rect x="-40.2" y="-15" width="80.4" height="30" rx="15" fill="#0f1629" stroke="#7758E8" stroke-opacity=".9"/>
+<circle cx="-25.200000000000003" cy="0" r="4" fill="#7758E8"/>
+<text class="m" x="-14.200000000000003" y="5" font-size="14" font-weight="700" fill="#e6edf3">.NET</text></g></g></g></g>
+<g transform="rotate(22 915 170)"><ellipse cx="915" cy="170" rx="205" ry="64" fill="none" stroke="url(#og)" stroke-width="1.4" stroke-opacity=".9"/>
+<g><animateMotion dur="19s" repeatCount="indefinite" begin="-4s" path="M1120 170 A205 64 0 1 0 710 170 A205 64 0 1 0 1120 170"/><g transform="rotate(-22)"><g><rect x="-35.9" y="-15" width="71.8" height="30" rx="15" fill="#0f1629" stroke="#f472b6" stroke-opacity=".9"/>
+<circle cx="-20.9" cy="0" r="4" fill="#f472b6"/>
+<text class="m" x="-9.899999999999999" y="5" font-size="14" font-weight="700" fill="#e6edf3">SQL</text></g></g></g><g><animateMotion dur="19s" repeatCount="indefinite" begin="-13s" path="M1120 170 A205 64 0 1 0 710 170 A205 64 0 1 0 1120 170"/><g transform="rotate(-22)"><g><rect x="-31.6" y="-15" width="63.2" height="30" rx="15" fill="#0f1629" stroke="#fbbf24" stroke-opacity=".9"/>
+<circle cx="-16.6" cy="0" r="4" fill="#fbbf24"/>
+<text class="m" x="-5.600000000000001" y="5" font-size="14" font-weight="700" fill="#e6edf3">JS</text></g></g></g><g><animateMotion dur="19s" repeatCount="indefinite" begin="-9s" path="M1120 170 A205 64 0 1 0 710 170 A205 64 0 1 0 1120 170"/><g transform="rotate(-22)"><g><rect x="-35.9" y="-15" width="71.8" height="30" rx="15" fill="#0f1629" stroke="#4ade80" stroke-opacity=".9"/>
+<circle cx="-20.9" cy="0" r="4" fill="#4ade80"/>
+<text class="m" x="-9.899999999999999" y="5" font-size="14" font-weight="700" fill="#e6edf3">Git</text></g></g></g></g>
+
+<!-- núcleo -->
+<polygon points="915.0,112.0 965.2,141.0 965.2,199.0 915.0,228.0 864.8,199.0 864.8,141.0" fill="#0f1629" stroke="url(#og)" stroke-width="2"/>
+<polygon points="915.0,124.0 954.8,147.0 954.8,193.0 915.0,216.0 875.2,193.0 875.2,147.0" fill="none" stroke="#7758E8" stroke-opacity=".5" class="pls"/>
+<text class="m" x="915" y="180" text-anchor="middle" font-size="30" font-weight="800" fill="url(#og)">&lt;/&gt;</text>
+
+<!-- texto -->
+<circle cx="72" cy="58" r="5" fill="#4ade80" class="pls"/>
+<text class="m" x="88" y="63" font-size="14" letter-spacing="3" fill="#22d3ee">UGB-FERP  ·  ENGENHARIA DE SOFTWARE</text>
+<text x="62" y="152" font-size="82" font-weight="800" fill="#7758E8" opacity=".45" filter="url(#blur)">Juan Lopes</text>
+<text x="62" y="152" font-size="82" font-weight="800" fill="url(#gname)">Juan Lopes</text>
+<text x="62" y="232" font-size="82" font-weight="800" fill="#7758E8" opacity=".45" filter="url(#blur)">Silvério</text>
+<text x="62" y="232" font-size="82" font-weight="800" fill="url(#gname)">Silvério</text>
+<text class="m" x="64" y="292" font-size="26" fill="#22d3ee">$</text>
+
+<clipPath id="tp0"><rect x="94" y="262" height="40" width="0"><animate attributeName="width" dur="15s" repeatCount="indefinite" keyTimes="0.0000;0.0267;0.1400;0.2800;0.3200;1.0000" values="0;0;296.4;296.4;0;0"/></rect></clipPath>
+<text class="m" clip-path="url(#tp0)" x="94" y="292" font-size="26" fill="#e6edf3" textLength="296.4" lengthAdjust="spacing">Desenvolvimento web</text>
+<g><animate attributeName="opacity" dur="15s" repeatCount="indefinite" keyTimes="0.0000;0.0267;0.1400;0.2800;0.3200;1.0000" values="0;0;1;1;0;0" calcMode="discrete"/>
+<rect class="cur" y="266" width="13" height="30" fill="#22d3ee"><animate attributeName="x" dur="15s" repeatCount="indefinite" keyTimes="0.0000;0.0267;0.1400;0.2800;0.3200;1.0000" values="94.0;94.0;390.4;390.4;94.0;94.0"/></rect></g>
+<clipPath id="tp1"><rect x="94" y="262" height="40" width="0"><animate attributeName="width" dur="15s" repeatCount="indefinite" keyTimes="0.0000;0.3600;0.4733;0.6133;0.6533;1.0000" values="0;0;280.8;280.8;0;0"/></rect></clipPath>
+<text class="m" clip-path="url(#tp1)" x="94" y="292" font-size="26" fill="#e6edf3" textLength="280.8" lengthAdjust="spacing">APIs e integrações</text>
+<g><animate attributeName="opacity" dur="15s" repeatCount="indefinite" keyTimes="0.0000;0.3600;0.4733;0.6133;0.6533;1.0000" values="0;0;1;1;0;0" calcMode="discrete"/>
+<rect class="cur" y="266" width="13" height="30" fill="#22d3ee"><animate attributeName="x" dur="15s" repeatCount="indefinite" keyTimes="0.0000;0.3600;0.4733;0.6133;0.6533;1.0000" values="94.0;94.0;374.8;374.8;94.0;94.0"/></rect></g>
+<clipPath id="tp2"><rect x="94" y="262" height="40" width="0"><animate attributeName="width" dur="15s" repeatCount="indefinite" keyTimes="0.0000;0.6933;0.8067;0.9467;0.9867;1.0000" values="0;0;280.8;280.8;0;0"/></rect></clipPath>
+<text class="m" clip-path="url(#tp2)" x="94" y="292" font-size="26" fill="#e6edf3" textLength="280.8" lengthAdjust="spacing">Dados e SQL Server</text>
+<g><animate attributeName="opacity" dur="15s" repeatCount="indefinite" keyTimes="0.0000;0.6933;0.8067;0.9467;0.9867;1.0000" values="0;0;1;1;0;0" calcMode="discrete"/>
+<rect class="cur" y="266" width="13" height="30" fill="#22d3ee"><animate attributeName="x" dur="15s" repeatCount="indefinite" keyTimes="0.0000;0.6933;0.8067;0.9467;0.9867;1.0000" values="94.0;94.0;374.8;374.8;94.0;94.0"/></rect></g>
+<text class="m" x="64" y="331" font-size="13" fill="#8b98b5">C#  ·  .NET  ·  SQL Server  ·  JavaScript  ·  Django  ·  Kubernetes</text>
+<rect x=".5" y=".5" width="1199" height="349" rx="18" fill="none" stroke="#1f2c4d"/>
+</svg>
